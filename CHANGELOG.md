@@ -2,6 +2,18 @@
 
 All notable changes to **LX Split-Screen Skills Boost**.
 
+## v2.3.0
+
+### Added
+
+- A floor for melee and agility, and another for survival. Both start at 0, so nothing changes until you raise them.
+- A percentage per player: whoever plays less can get the whole floor and the veteran half of it, or nothing.
+
+### Changed
+
+- Raising a floor in the options applies right away to the characters in play. It used to wait for the next spawn.
+- The game's per-frame player event is released once everyone got their skills.
+
 ## v2.2.0
 
 Update to an already published mod. Earlier versions are on the Workshop page.

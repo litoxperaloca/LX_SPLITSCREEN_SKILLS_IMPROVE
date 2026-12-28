@@ -1,0 +1,77 @@
+{
+  "UI_LXSI_name": {
+    "EN": "LX Split-Screen Skills Boost",
+    "ES": "LX Pantalla dividida: mejora de habilidades",
+    "RU": "LX Разделённый экран: прокачка навыков"
+  },
+  "UI_LXSI_desc": {
+    "EN": "Brings every local character (split-screen included) up to a skill floor, once per character. Levels are only ever raised, never lowered.",
+    "ES": "Lleva a cada personaje local (pantalla dividida incluida) a un piso de habilidades, una vez por personaje. Los niveles solo suben, nunca bajan.",
+    "RU": "Поднимает навыки каждого локального персонажа (включая разделённый экран) до заданного уровня, один раз на персонажа. Навыки только повышаются, никогда не понижаются."
+  },
+  "UI_LXSI_enable": {
+    "EN": "Enable skill boost",
+    "ES": "Activar mejora de habilidades",
+    "RU": "Включить прокачку навыков"
+  },
+  "UI_LXSI_enable_tip": {
+    "EN": "Off = the mod does nothing. Characters who already got their skills keep them.",
+    "ES": "Apagado = el mod no hace nada. Los personajes que ya recibieron las habilidades las conservan.",
+    "RU": "Выключено — мод ничего не делает. Персонажи, уже получившие навыки, их сохраняют."
+  },
+  "UI_LXSI_combat": {
+    "EN": "Combat floor",
+    "ES": "Piso de combate",
+    "RU": "Минимальный уровень боевых навыков"
+  },
+  "UI_LXSI_combat_tip": {
+    "EN": "Strength, Fitness, Aiming and Reloading are raised to this level. 0 = leave them alone.",
+    "ES": "Fuerza, Estado físico, Puntería y Recarga suben a este nivel. 0 = no tocarlas.",
+    "RU": "Сила, Фитнес, Точность и Перезарядка поднимаются до этого уровня. 0 — не трогать."
+  },
+  "UI_LXSI_melee": {
+    "EN": "Melee and agility floor",
+    "ES": "Piso de cuerpo a cuerpo y agilidad",
+    "RU": "Минимум ближнего боя и ловкости"
+  },
+  "UI_LXSI_melee_tip": {
+    "EN": "Axes, blunt weapons, blades, spears, Maintenance, Nimble, Lightfooted, Sneaking and Sprinting go up to this level. 0 = leave them alone.",
+    "ES": "Hachas, contundentes, filos, lanzas, Mantenimiento, Destreza, Pies ligeros, Sigilo y Carrera suben a este nivel. 0 = no tocarlas.",
+    "RU": "Топоры, дробящее, клинки, копья, обслуживание, проворство, лёгкий шаг, скрытность и бег поднимаются до этого уровня. 0 = не трогать."
+  },
+  "UI_LXSI_craft": {
+    "EN": "Crafting floor",
+    "ES": "Piso de fabricación",
+    "RU": "Минимальный уровень ремесленных навыков"
+  },
+  "UI_LXSI_craft_tip": {
+    "EN": "Carpentry, Metalworking, Electrical, Mechanics, Masonry, Blacksmith, Carving, Tailoring, Pottery, Glassmaking and Butchering are raised to this level. 5 unlocks most building recipes. 0 = leave them alone.",
+    "ES": "Carpintería, Metalistería, Electricidad, Mecánica, Albañilería, Herrería, Tallado, Costura, Alfarería, Cristalería y Carnicería suben a este nivel. 5 desbloquea casi todas las recetas de construcción. 0 = no tocarlas.",
+    "RU": "Плотничество, Газосварка, Электрика, Автомеханика, Каменная кладка, Кузнечное дело, Резьба, Шитьё, Гончарное дело, Стеклоделие и Мясницкое дело поднимаются до этого уровня. 5 открывает большинство рецептов строительства. 0 — не трогать."
+  },
+  "UI_LXSI_survival": {
+    "EN": "Survival floor",
+    "ES": "Piso de supervivencia",
+    "RU": "Минимум выживания"
+  },
+  "UI_LXSI_survival_tip": {
+    "EN": "First Aid, Cooking, Agriculture, Animal Care, Fishing, Foraging, Trapping, Tracking and Knapping go up to this level. 0 = leave them alone.",
+    "ES": "Primeros auxilios, Cocina, Agricultura, Cuidado de animales, Pesca, Rebuscar, Trampas, Rastreo y Labrar piedra suben a este nivel. 0 = no tocarlas.",
+    "RU": "Первая помощь, кулинария, земледелие, животноводство, рыбалка, собирательство, ловушки, следопытство и обработка камня поднимаются до этого уровня. 0 = не трогать."
+  },
+  "UI_LXSI_player": {
+    "EN": "Player %1: how much of the floor",
+    "ES": "Jugador %1: cuánto del piso recibe",
+    "RU": "Игрок %1: доля минимума"
+  },
+  "UI_LXSI_player_tip": {
+    "EN": "In percent. 100 = the levels above, 50 = half, 0 = nothing. Useful to give whoever plays less a head start.",
+    "ES": "En porcentaje. 100 = los niveles de arriba, 50 = la mitad, 0 = nada. Sirve para darle ventaja a quien juega menos.",
+    "RU": "В процентах. 100 = уровни выше, 50 = половина, 0 = ничего. Помогает дать фору тому, кто играет реже."
+  },
+  "UI_LXSI_halo": {
+    "EN": "Skills raised",
+    "ES": "Habilidades mejoradas",
+    "RU": "Навыки повышены"
+  }
+}
