@@ -6,7 +6,7 @@
 
 > Two people on one couch should be building and fighting, not grinding the same early levels twice.
 
-`Project Zomboid B42.21+` · `v2.2.0` · `CC0`
+`Project Zomboid B42.21+` · `v2.3.0` · `CC0`
 
 [English](#english) · [Español](#español) · [Русский](#русский)
 
@@ -27,10 +27,11 @@ B42 keeps improving controller support, but it is still rough, and the aim-and-s
 ### What it does
 
 - **A floor, not a handout** — Levels are only ever **raised**. A character who is already above the floor keeps everything they have — the mod never takes a level away.
-- **Two groups, both adjustable** — Combat (Strength, Fitness, Aiming, Reloading) defaults to 10. Crafting (Carpentry, Metalworking, Electrical, Mechanics, Masonry, Blacksmith, Carving, Tailoring, Pottery, Glassmaking, Butchering) defaults to 5, which is where most building recipes unlock. Set either to 0 to leave that group alone.
+- **Four groups, all adjustable** — Combat (Strength, Fitness, Aiming, Reloading) defaults to 10. Crafting (Carpentry, Metalworking, Electrical, Mechanics, Masonry, Blacksmith, Carving, Tailoring, Pottery, Glassmaking, Butchering) defaults to 5, which is where most building recipes unlock. Melee and agility, and Survival, start at 0: raise them if you want them. 0 leaves a group alone.
+- **A share per player** — Each player gets a percentage of the floor, 100% by default. Give whoever plays less the whole of it and the veteran half, or nothing.
 - **Every local character** — Players 1 through 4, each once, each tracked separately.
 - **Recipes come with the levels** — It raises skills through the same path the game's own debug menu uses, which fires the level-up event — so the recipes those levels auto-unlock are actually learned, instead of you having the level but not the recipe.
-- **Top up later** — Raise the floor in the options and existing characters catch up the next time they spawn. Lower it and nothing is taken away.
+- **Top up later** — Raise the floor in the options and the characters in play catch up right away. Lower it and nothing is taken away.
 
 ### Requirements
 
@@ -53,12 +54,12 @@ Subscribe on the Workshop page. Steam downloads it; then start Project Zomboid, 
 
 ### Options
 
-Options → MODS → **LX Split-Screen Skills Boost**. Master switch, combat floor (0–10) and crafting floor (0–10).
+Options → MODS → **LX Split-Screen Skills Boost**. Master switch, a floor for each of the four groups (0–10) and a percentage per player.
 
 ### Notes
 
 - This is a convenience mod — it is meant to skip a grind you have already done, not to be balanced.
-- Applied about 2.5 seconds after spawning, once the character has finished initialising.
+- Applied right after spawning, as soon as the character is ready.
 - Works in normal singleplayer too; split-screen is just where doing the grind twice hurts most.
 
 ### License
@@ -101,10 +102,11 @@ La B42 viene mejorando el soporte de mando, pero todavía deja mucho que desear,
 ### Qué hace
 
 - **Un piso, no un regalo** — Los niveles solo **suben**. Un personaje que ya está por encima del piso conserva todo lo que tiene — el mod nunca saca un nivel.
-- **Dos grupos, los dos ajustables** — Combate (Fuerza, Estado físico, Puntería, Recarga) viene en 10. Crafteo (Carpintería, Metalistería, Electricidad, Mecánica, Albañilería, Herrería, Tallado, Costura, Alfarería, Vidriería, Carnicería) viene en 5, que es donde se desbloquean casi todas las recetas de construcción. Poné cualquiera en 0 para no tocar ese grupo.
+- **Cuatro grupos, todos ajustables** — Combate (Fuerza, Estado físico, Puntería, Recarga) viene en 10. Fabricación (Carpintería, Metalistería, Electricidad, Mecánica, Albañilería, Herrería, Tallado, Costura, Alfarería, Cristalería, Carnicería) viene en 5, que es donde se desbloquean casi todas las recetas de construcción. Cuerpo a cuerpo y agilidad, y Supervivencia, arrancan en 0: subilos si los querés. En 0 no se toca ese grupo.
+- **Una parte por jugador** — Cada jugador recibe un porcentaje del piso, 100% de fábrica. Podés darle todo a quien juega menos y la mitad, o nada, al veterano.
 - **Cada personaje local** — Jugadores 1 a 4, cada uno una vez, cada uno registrado por separado.
 - **Las recetas vienen con los niveles** — Sube las habilidades por el mismo camino que usa el menú de debug del juego, que dispara el evento de subida de nivel — así las recetas que esos niveles desbloquean solas se aprenden de verdad, en vez de quedarte con el nivel pero sin la receta.
-- **Completar después** — Subí el piso en las opciones y los personajes existentes se ponen al día la próxima vez que aparezcan. Bajálo y no se saca nada.
+- **Completar después** — Subí el piso en las opciones y los personajes que están jugando se ponen al día en el acto. Bajálo y no se saca nada.
 
 ### Requisitos
 
@@ -128,12 +130,12 @@ alcanza para todos los jugadores.
 
 ### Opciones
 
-Opciones → MODS → **LX Pantalla dividida: mejora de habilidades**. Interruptor general, piso de combate (0–10) y piso de crafteo (0–10).
+Opciones → MODS → **LX Pantalla dividida: mejora de habilidades**. Interruptor general, un piso para cada uno de los cuatro grupos (0–10) y un porcentaje por jugador.
 
 ### Notas
 
 - Es un mod de comodidad — está para saltearse un grindeo que ya hiciste, no para estar balanceado.
-- Se aplica unos 2,5 segundos después de aparecer, cuando el personaje terminó de inicializarse.
+- Se aplica apenas aparecés, en cuanto el personaje está listo.
 - Funciona también en un jugador normal; la pantalla dividida es solo donde más duele hacer el grindeo dos veces.
 
 ### Licencia
@@ -154,8 +156,8 @@ Si estos mods te arreglaron el coop, podés invitarme un café — [![ko-fi](htt
 - [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE) — Un equipo inicial configurable por personaje local.
 - [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit) — Theodore, el NPC familiar, reacciona a todos los jugadores locales y anda con mando.
 - [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit) — Los asentamientos de bandidos se abren en tu mitad de pantalla, andan con mando, y siguen apareciendo mientras viajas.
-- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit) — Cada jugador tiene su propio panel de respiracion bajo tierra, abierto y manejado con su propio mando.
-- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit) — Los dos jugadores pueden volar los helicopteros, cada uno con su mando y control analogico.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit) — Cada jugador tiene su propio panel de respiración bajo tierra, abierto y manejado con su propio mando.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit) — Los dos jugadores pueden volar los helicópteros, cada uno con su mando y control analogico.
 
 ---
 
@@ -176,10 +178,11 @@ B42 продолжает улучшать поддержку контролле�
 ### Что делает
 
 - **Порог, а не подарок** — Навыки только **повышаются**. Персонаж, который уже выше порога, сохраняет всё, что у него есть — мод никогда не отнимает уровень.
-- **Две группы, обе настраиваемые** — Боевые (Сила, Фитнес, Точность, Перезарядка) по умолчанию 10. Ремесленные (Плотничество, Газосварка, Электрика, Автомеханика, Каменная кладка, Кузнечное дело, Резьба, Шитьё, Гончарное дело, Стеклоделие, Мясницкое дело) по умолчанию 5 — там открывается большинство рецептов строительства. Поставьте 0, чтобы не трогать группу.
+- **Четыре группы, все настраиваемые** — Боевые (Сила, Фитнес, Точность, Перезарядка) по умолчанию 10. Ремесленные — 5, на этом уровне открывается большинство строительных рецептов. Ближний бой с ловкостью и Выживание начинаются с 0. Значение 0 не трогает группу.
+- **Доля для каждого игрока** — Каждый игрок получает процент от порога, по умолчанию 100%. Тому, кто играет реже, можно дать всё, а ветерану — половину или ничего.
 - **Каждый локальный персонаж** — Игроки с первого по четвёртого, каждый по разу, каждый учитывается отдельно.
 - **Рецепты идут вместе с уровнями** — Навыки поднимаются тем же путём, которым пользуется отладочное меню игры, и это запускает событие повышения уровня — поэтому рецепты, открывающиеся на этих уровнях автоматически, действительно изучаются, а не остаются недоступными при нужном уровне.
-- **Можно дотянуть позже** — Поднимите порог в настройках, и существующие персонажи догонят его при следующем появлении. Опустите — ничего не отнимется.
+- **Можно дотянуть позже** — Поднимите порог в настройках, и персонажи в игре догонят его сразу. Опустите — ничего не отнимется.
 
 ### Требования
 
@@ -203,12 +206,12 @@ B42 продолжает улучшать поддержку контролле�
 
 ### Настройки
 
-Настройки → МОДЫ → **LX Разделённый экран: прокачка навыков**. Главный переключатель, порог боевых навыков (0–10) и порог ремесленных (0–10).
+Настройки → МОДЫ → **LX Разделённый экран: прокачка навыков**. Главный переключатель, порог для каждой из четырёх групп (0–10) и процент для каждого игрока.
 
 ### Примечания
 
 - Это мод для удобства — он сделан, чтобы пропустить гринд, который вы уже проходили, а не чтобы быть сбалансированным.
-- Применяется примерно через 2,5 секунды после появления, когда персонаж закончил инициализацию.
+- Применяется сразу после появления, как только персонаж готов.
 - Работает и в обычной одиночной игре; при разделённом экране просто больнее всего проходить гринд дважды.
 
 ### Лицензия
