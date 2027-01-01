@@ -1,58 +1,59 @@
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3831322679"><img src=".github/img/portada.en.jpg" alt="Skills Boost. Start fighting, not grinding." width="100%"></a></p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3831322679"><img src=".github/img/b-steam.en.svg" alt="Get it free on Steam"></a>
+  <a href="https://steamcommunity.com/id/litoxperaloca/myworkshopfiles/?appid=108600"><img src=".github/img/b-todos.en.svg" alt="All LX mods"></a>
+</p>
+
+<div align="center">
+
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
+
+`Project Zomboid B42.21+` · `v2.3.0` · `CC0` · [What's new](CHANGELOG.md)
+
+</div>
+
 # LX Split-Screen Skills Boost
 
-**A skill floor for every local character**
+Two people on one couch should be building and fighting, not grinding the same early levels twice.
 
-![LX Split-Screen Skills Boost](42/poster.png)
+<table>
+  <tr>
+    <td width="33%" valign="top">Brings every local character up to a skill floor you choose.</td>
+    <td width="33%" valign="top">Levels only go up, never down.</td>
+    <td width="33%" valign="top">The recipes for those levels are learned automatically.</td>
+  </tr>
+</table>
 
-> Two people on one couch should be building and fighting, not grinding the same early levels twice.
+<h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
 
-`Project Zomboid B42.21+` · `v2.3.0` · `CC0`
+- **A floor, not a handout.** Levels are only ever **raised**. A character who is already above the floor keeps everything they have — the mod never takes a level away.
+- **Four groups, all adjustable.** Combat (Strength, Fitness, Aiming, Reloading) defaults to 10. Crafting (Carpentry, Metalworking, Electrical, Mechanics, Masonry, Blacksmith, Carving, Tailoring, Pottery, Glassmaking, Butchering) defaults to 5, which is where most building recipes unlock. Melee and agility, and Survival, start at 0: raise them if you want them. 0 leaves a group alone.
+- **A share per player.** Each player gets a percentage of the floor, 100% by default. Give whoever plays less the whole of it and the veteran half, or nothing.
+- **Every local character.** Players 1 through 4, each once, each tracked separately.
+- **Recipes come with the levels.** It raises skills through the same path the game's own debug menu uses, which fires the level-up event — so the recipes those levels auto-unlock are actually learned, instead of you having the level but not the recipe.
+- **Top up later.** Raise the floor in the options and the characters in play catch up right away. Lower it and nothing is taken away.
 
-[English](#english) · [Español](#español) · [Русский](#русский)
+<h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 
----
+It needs no other mod.
 
-## English
+1. **Subscribe** to [LX Split-Screen Skills Boost](https://steamcommunity.com/sharedfiles/filedetails/?id=3831322679) on Steam, which downloads it for you.
+2. **Enable it** under **Mods** in the main menu. Enabling it once covers every player. Saves keep their own list: change it there too.
 
-This mod is part of the **LX Split-Screen Suite**, seven mods that make Project Zomboid B42 playable in 2–4 player couch co-op, with or without a gamepad. Each one stands alone — install only what you need.
+<details>
+<summary><b>Installing by hand</b></summary>
 
-### Why split-screen?
-
-Split-screen is the mode that carries the most bugs in stable B42 — and the mods worth playing with, like Bandits and Project A-Life, are built for singleplayer and online multiplayer. Nobody is fixing couch co-op. This suite exists to close that gap: to make split-screen as playable as the modes that get the attention.
-
-### Why gamepad?
-
-B42 keeps improving controller support, but it is still rough, and the aim-and-shoot rework left gunplay on a gamepad close to unusable — you cannot even shoot a zombie lying on the ground. Split-screen *with* a gamepad is the worst case the game offers. These mods give PZ back an aim that was designed for a stick: assist on the vertical axis, B41-style lock-on, per-player aim state, and a lot more.
-
-### What it does
-
-- **A floor, not a handout** — Levels are only ever **raised**. A character who is already above the floor keeps everything they have — the mod never takes a level away.
-- **Four groups, all adjustable** — Combat (Strength, Fitness, Aiming, Reloading) defaults to 10. Crafting (Carpentry, Metalworking, Electrical, Mechanics, Masonry, Blacksmith, Carving, Tailoring, Pottery, Glassmaking, Butchering) defaults to 5, which is where most building recipes unlock. Melee and agility, and Survival, start at 0: raise them if you want them. 0 leaves a group alone.
-- **A share per player** — Each player gets a percentage of the floor, 100% by default. Give whoever plays less the whole of it and the veteran half, or nothing.
-- **Every local character** — Players 1 through 4, each once, each tracked separately.
-- **Recipes come with the levels** — It raises skills through the same path the game's own debug menu uses, which fires the level-up event — so the recipes those levels auto-unlock are actually learned, instead of you having the level but not the recipe.
-- **Top up later** — Raise the floor in the options and the characters in play catch up right away. Lower it and nothing is taken away.
-
-### Requirements
-
-None. Vanilla B42.21 is enough.
-
-### Installing
-
-**From the Steam Workshop (recommended)**
-Subscribe on the Workshop page. Steam downloads it; then start Project Zomboid, go to
-**Mods** in the main menu and enable it. In split-screen, enabling it once covers all players.
-
-**Manually**
-1. Download this repository (green **Code** button -> **Download ZIP**) and unzip it.
-2. Copy the folder `LX_SPLITSCREEN_SKILLS_IMPROVE` into your Zomboid mods folder:
+1. Download [the ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder `LX_SPLITSCREEN_SKILLS_IMPROVE-main` to `LX_SPLITSCREEN_SKILLS_IMPROVE` and copy it into your mods folder:
    - Windows: `C:\Users\<you>\Zomboid\mods\`
    - Linux: `~/Zomboid/mods/`
    - macOS: `~/Library/Application Support/Zomboid/mods/`
-   The result must be `...\Zomboid\mods\LX_SPLITSCREEN_SKILLS_IMPROVE\42\mod.info`.
-3. Start the game, open **Mods** in the main menu and enable **LX Split-Screen Skills Boost**.
+3. The result must be `...\Zomboid\mods\LX_SPLITSCREEN_SKILLS_IMPROVE\42\mod.info`. Start the game, open **Mods** and enable it.
 
-### Options
+</details>
+
+<h3><img src=".github/img/t-opciones.en.svg" alt="Options" width="100%"></h3>
 
 Options → MODS → **LX Split-Screen Skills Boost**. Master switch, a floor for each of the four groups (0–10) and a percentage per player.
 
@@ -62,176 +63,64 @@ Options → MODS → **LX Split-Screen Skills Boost**. Master switch, a floor fo
 - Applied right after spawning, as soon as the character is ready.
 - Works in normal singleplayer too; split-screen is just where doing the grind twice hurts most.
 
+<a name="mods"></a>
+
+<h3><img src=".github/img/t-suite.en.svg" alt="More mods for two" width="100%"></h3>
+
+**Mods ask for “the player”. Player 1 always answers.** Split-screen is the mode that carries the most bugs in stable B42, and the mods worth playing with are built for singleplayer or online. On a gamepad it is worse: the new aiming will not even let you shoot a zombie on the ground. The LX mods close that gap. Each one stands alone: install only what you need.
+
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Hit the one crawling at your feet again." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Bandits finally know there are two of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Two go in. Two come out." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPCs see both of you. And act on it." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. The one to install first." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Player 2 gets to fly too." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. One drives. The other shoots from the roof." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Build without opening the giant window." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Shotgun, machete and backpack from minute one." width="15%"></a>
+<img src=".github/img/m-skills-boost-aca.jpg" alt="Skills Boost. Start fighting, not grinding." width="15%">
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Amy cooks for both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. One button to get your friend back up." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. One story, told to both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Your son finally sees both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. The map keeps filling up as you travel." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Go down together. One mask each." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. A car shows up and the screen doesn’t freeze." width="15%"></a>
+</p>
+
+<details>
+<summary><b>What each one does</b></summary>
+
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Hit the one crawling at your feet again.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Bandits finally know there are two of you.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Two go in. Two come out.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPCs see both of you. And act on it.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). The one to install first.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Player 2 gets to fly too.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). One drives. The other shoots from the roof.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Build without opening the giant window.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Shotgun, machete and backpack from minute one.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Amy cooks for both of you.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). One button to get your friend back up.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Leg wound? Get on my shoulder.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). One story, told to both of you.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Your son finally sees both of you.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). The map keeps filling up as you travel.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Go down together. One mask each.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). A car shows up and the screen doesn’t freeze.
+
+</details>
+
+Did it fix your co-op? A [thumbs up on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3831322679) takes ten seconds and helps others find it. Found a bug? [Tell me here](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE/issues) and attach the end of your `console.txt` file.
+
+If these mods made your co-op run work, you can buy me a coffee.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.en.svg" alt="Buy me a coffee"></a>
+
 ### License
 
-**CC0 1.0 Universal** — public domain dedication. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See `LICENSE`.
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE).
 
-### Support
-
-If these mods made your co-op run work, you can buy me a coffee — [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T2O829VMQJ)
-
-### The rest of the suite
-
-- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes) — Split-screen stability: vehicle crash, player 2 aiming, map stutter, error spam.
-- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim) — Controller aim assist and B41-style lock-on, per local player.
-- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING) — B41-style build menu in the context menu, because B42's window does not fit.
-- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit) — Project A-Life NPCs react to every local player, not just player 1.
-- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit) — Bandits target the right player, companions follow who recruited them.
-- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE) — A configurable starter kit per local character.
-- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit) — Theodore, the family NPC, reacts to every local player and works with a gamepad.
-- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit) — Bandit settlements open on your half of the screen, take a gamepad, and keep appearing as you travel.
-- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit) — Each player gets their own breathing panel underground, opened and driven by their own gamepad.
-- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit) — Both players can fly the helicopters, each on their own gamepad, with analog stick control.
-
----
-
-## Español
-
-> Dos personas en un sillón deberían estar construyendo y peleando, no moliendo los mismos niveles iniciales dos veces.
-
-Este mod es parte de la **LX Split-Screen Suite**, siete mods que hacen jugable Project Zomboid B42 en coop de sillón de 2 a 4 jugadores, con o sin mando. Cada uno funciona por separado — instalá solo lo que precises.
-
-### ¿Por qué pantalla dividida?
-
-Es la modalidad con más bugs en la B42 estable — y los mods que valen la pena, como Bandits y Project A-Life, están pensados para un jugador y multijugador online. Nadie arregla el coop de sillón. Esta suite existe para cerrar esa brecha: dejar la pantalla dividida a la par de las modalidades que sí reciben atención.
-
-### ¿Por qué mando?
-
-La B42 viene mejorando el soporte de mando, pero todavía deja mucho que desear, y el rework de apuntado y disparo dejó el tiroteo con mando casi imposible — ni siquiera podés dispararle a un zombi en el suelo. Pantalla dividida *con* mando es el peor escenario posible del juego. Estos mods le devuelven a PZ un apuntado pensado para stick: asistencia en el eje vertical, fijado de blanco estilo B41, estado de apuntado por jugador, y bastante más.
-
-### Qué hace
-
-- **Un piso, no un regalo** — Los niveles solo **suben**. Un personaje que ya está por encima del piso conserva todo lo que tiene — el mod nunca saca un nivel.
-- **Cuatro grupos, todos ajustables** — Combate (Fuerza, Estado físico, Puntería, Recarga) viene en 10. Fabricación (Carpintería, Metalistería, Electricidad, Mecánica, Albañilería, Herrería, Tallado, Costura, Alfarería, Cristalería, Carnicería) viene en 5, que es donde se desbloquean casi todas las recetas de construcción. Cuerpo a cuerpo y agilidad, y Supervivencia, arrancan en 0: subilos si los querés. En 0 no se toca ese grupo.
-- **Una parte por jugador** — Cada jugador recibe un porcentaje del piso, 100% de fábrica. Podés darle todo a quien juega menos y la mitad, o nada, al veterano.
-- **Cada personaje local** — Jugadores 1 a 4, cada uno una vez, cada uno registrado por separado.
-- **Las recetas vienen con los niveles** — Sube las habilidades por el mismo camino que usa el menú de debug del juego, que dispara el evento de subida de nivel — así las recetas que esos niveles desbloquean solas se aprenden de verdad, en vez de quedarte con el nivel pero sin la receta.
-- **Completar después** — Subí el piso en las opciones y los personajes que están jugando se ponen al día en el acto. Bajálo y no se saca nada.
-
-### Requisitos
-
-Ninguno. Alcanza con B42.21 vanilla.
-
-### Instalación
-
-**Desde el Steam Workshop (recomendado)**
-Suscribite en la página del Workshop. Steam lo descarga solo; después abrí Project Zomboid,
-andá a **Mods** en el menú principal y activalo. En pantalla dividida, con activarlo una vez
-alcanza para todos los jugadores.
-
-**A mano**
-1. Descargá este repositorio (botón verde **Code** -> **Download ZIP**) y descomprimilo.
-2. Copiá la carpeta `LX_SPLITSCREEN_SKILLS_IMPROVE` a tu carpeta de mods de Zomboid:
-   - Windows: `C:\Users\<vos>\Zomboid\mods\`
-   - Linux: `~/Zomboid/mods/`
-   - macOS: `~/Library/Application Support/Zomboid/mods/`
-   Tiene que quedar `...\Zomboid\mods\LX_SPLITSCREEN_SKILLS_IMPROVE\42\mod.info`.
-3. Abrí el juego, entrá a **Mods** en el menú principal y activá **LX Split-Screen Skills Boost**.
-
-### Opciones
-
-Opciones → MODS → **LX Pantalla dividida: mejora de habilidades**. Interruptor general, un piso para cada uno de los cuatro grupos (0–10) y un porcentaje por jugador.
-
-### Notas
-
-- Es un mod de comodidad — está para saltearse un grindeo que ya hiciste, no para estar balanceado.
-- Se aplica apenas aparecés, en cuanto el personaje está listo.
-- Funciona también en un jugador normal; la pantalla dividida es solo donde más duele hacer el grindeo dos veces.
-
-### Licencia
-
-**CC0 1.0 Universal** — dedicado al dominio público. Hacé lo que quieras: copialo, cambialo, metélo en un modpack, publicalo, vendelo. No hace falta permiso ni crédito (aunque siempre se agradece). Ver `LICENSE`.
-
-### Apoyar
-
-Si estos mods te arreglaron el coop, podés invitarme un café — [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T2O829VMQJ)
-
-### El resto de la suite
-
-- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes) — Estabilidad en pantalla dividida: crash de vehículos, apuntado del jugador 2, tirones del mapa, spam de errores.
-- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim) — Asistencia de apuntado con mando y fijado de blanco estilo B41, por jugador local.
-- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING) — Menú de construcción estilo B41 en el menú contextual, porque la ventana de B42 no entra.
-- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit) — Los NPCs de Project A-Life reaccionan a todos los jugadores locales, no solo al 1.
-- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit) — Los bandidos apuntan al jugador correcto, los compañeros siguen a quien los reclutó.
-- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE) — Un equipo inicial configurable por personaje local.
-- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit) — Theodore, el NPC familiar, reacciona a todos los jugadores locales y anda con mando.
-- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit) — Los asentamientos de bandidos se abren en tu mitad de pantalla, andan con mando, y siguen apareciendo mientras viajas.
-- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit) — Cada jugador tiene su propio panel de respiración bajo tierra, abierto y manejado con su propio mando.
-- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit) — Los dos jugadores pueden volar los helicópteros, cada uno con su mando y control analogico.
-
----
-
-## Русский
-
-> Двое на одном диване должны строить и драться, а не дважды перемалывать одни и те же начальные уровни.
-
-Этот мод входит в набор **LX Split-Screen Suite** — семь модов, которые делают Project Zomboid B42 играбельным в совместной игре на диване для 2–4 человек, с геймпадом или без. Каждый работает сам по себе — ставьте только нужное.
-
-### Почему разделённый экран?
-
-Разделённый экран — режим с наибольшим числом ошибок в стабильной B42, а моды, ради которых стоит играть, вроде Bandits и Project A-Life, сделаны под одиночную игру и сетевой мультиплеер. Совместной игрой на диване не занимается никто. Этот набор существует, чтобы закрыть пробел: сделать разделённый экран таким же играбельным, как режимы, которым достаётся внимание.
-
-### Почему геймпад?
-
-B42 продолжает улучшать поддержку контроллеров, но она всё ещё сырая, а переработка прицеливания и стрельбы сделала перестрелки с геймпада почти невозможными — вы даже не можете выстрелить в зомби, лежащего на полу. Разделённый экран *вместе* с геймпадом — худший случай, который предлагает игра. Эти моды возвращают PZ прицеливание, рассчитанное на стик: помощь по вертикальной оси, захват цели в стиле B41, отдельное состояние прицеливания для каждого игрока и многое другое.
-
-### Что делает
-
-- **Порог, а не подарок** — Навыки только **повышаются**. Персонаж, который уже выше порога, сохраняет всё, что у него есть — мод никогда не отнимает уровень.
-- **Четыре группы, все настраиваемые** — Боевые (Сила, Фитнес, Точность, Перезарядка) по умолчанию 10. Ремесленные — 5, на этом уровне открывается большинство строительных рецептов. Ближний бой с ловкостью и Выживание начинаются с 0. Значение 0 не трогает группу.
-- **Доля для каждого игрока** — Каждый игрок получает процент от порога, по умолчанию 100%. Тому, кто играет реже, можно дать всё, а ветерану — половину или ничего.
-- **Каждый локальный персонаж** — Игроки с первого по четвёртого, каждый по разу, каждый учитывается отдельно.
-- **Рецепты идут вместе с уровнями** — Навыки поднимаются тем же путём, которым пользуется отладочное меню игры, и это запускает событие повышения уровня — поэтому рецепты, открывающиеся на этих уровнях автоматически, действительно изучаются, а не остаются недоступными при нужном уровне.
-- **Можно дотянуть позже** — Поднимите порог в настройках, и персонажи в игре догонят его сразу. Опустите — ничего не отнимется.
-
-### Требования
-
-Нет. Достаточно обычной B42.21.
-
-### Установка
-
-**Из Steam Workshop (рекомендуется)**
-Подпишитесь на странице Workshop. Steam скачает мод сам; затем запустите Project Zomboid,
-откройте **Моды** в главном меню и включите его. При разделённом экране достаточно включить
-один раз — это работает для всех игроков.
-
-**Вручную**
-1. Скачайте этот репозиторий (зелёная кнопка **Code** -> **Download ZIP**) и распакуйте.
-2. Скопируйте папку `LX_SPLITSCREEN_SKILLS_IMPROVE` в папку модов Zomboid:
-   - Windows: `C:\Users\<вы>\Zomboid\mods\`
-   - Linux: `~/Zomboid/mods/`
-   - macOS: `~/Library/Application Support/Zomboid/mods/`
-   Должно получиться `...\Zomboid\mods\LX_SPLITSCREEN_SKILLS_IMPROVE\42\mod.info`.
-3. Запустите игру, откройте **Моды** в главном меню и включите **LX Split-Screen Skills Boost**.
-
-### Настройки
-
-Настройки → МОДЫ → **LX Разделённый экран: прокачка навыков**. Главный переключатель, порог для каждой из четырёх групп (0–10) и процент для каждого игрока.
-
-### Примечания
-
-- Это мод для удобства — он сделан, чтобы пропустить гринд, который вы уже проходили, а не чтобы быть сбалансированным.
-- Применяется сразу после появления, как только персонаж готов.
-- Работает и в обычной одиночной игре; при разделённом экране просто больнее всего проходить гринд дважды.
-
-### Лицензия
-
-**CC0 1.0 Universal** — передано в общественное достояние. Делайте что угодно: копируйте, изменяйте, включайте в сборки модов, публикуйте, продавайте. Разрешение не требуется, указание авторства не обязательно (но всегда приятно). См. `LICENSE`.
-
-### Поддержать
-
-Если эти моды помогли вашей совместной игре, можете угостить меня кофе — [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T2O829VMQJ)
-
-### Остальные моды набора
-
-- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes) — Стабильность разделённого экрана: вылет транспорта, прицеливание второго игрока, подтормаживания карты.
-- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim) — Помощь прицеливания с геймпада и захват цели в стиле B41 для каждого локального игрока.
-- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING) — Меню строительства в стиле B41 в контекстном меню, потому что окно B42 не помещается.
-- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit) — NPC из Project A-Life реагируют на всех локальных игроков, а не только на первого.
-- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit) — Бандиты целятся в нужного игрока, напарники следуют за тем, кто их нанял.
-- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE) — Настраиваемый стартовый набор для каждого локального персонажа.
-- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit) — Theodore реагирует на всех локальных игроков и работает с геймпадом.
-- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit) — Поселения бандитов открываются на вашей половине экрана, работают с геймпадом и продолжают появляться по мере путешествия.
-- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit) — У каждого игрока своя панель дыхания под землёй, открываемая и управляемая своим геймпадом.
-- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit) — Оба игрока могут летать на вертолётах, каждый со своим геймпадом и аналоговым управлением.
-
+<p align="center"><sub>Mods made by <a href="https://github.com/litoxperaloca">litoxperaloca</a>, not affiliated with The Indie Stone. Project Zomboid is theirs, and each original mod belongs to its author.</sub></p>
